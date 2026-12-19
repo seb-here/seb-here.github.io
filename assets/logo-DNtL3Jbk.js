@@ -1,0 +1,1 @@
+var e=`/assets/logo-DRkiIBX1.webp`;export{e as t};

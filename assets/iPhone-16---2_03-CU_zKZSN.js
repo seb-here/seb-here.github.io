@@ -1,0 +1,1 @@
+var e=`/assets/iPhone-16---2_01-DOQcCoqy.webp`,t=`/assets/iPhone-16---2_02-BTbxGd4d.webp`,n=`/assets/iPhone-16---2_03-CdgHCNEW.webp`;export{t as n,e as r,n as t};
